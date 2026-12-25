@@ -38,6 +38,6 @@
         "@types/lodash": "^4.17.28",
         "@types/node": "^26.6.12",
         "discord.js": "^14.28.1",
-        "typescript": "^7.0.2"
+        "typescript": "^7.1.2"
     }
 }
