@@ -37,7 +37,7 @@
     "devDependencies": {
         "@types/lodash": "^4.17.28",
         "@types/node": "^26.6.12",
-        "discord.js": "^14.28.1",
+        "discord.js": "^14.29.0",
         "typescript": "^7.1.2"
     }
 }
